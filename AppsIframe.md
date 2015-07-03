@@ -5,8 +5,6 @@ on a channel (*autostart mode* or *full screen*) or loaded when the user presses
 
 ## Example
 
-### [[R7Ext lib|Library]] dependency
-
 In order to easily communicate with the R7 box, we developed a library that
 makes interaction simple. The library is hosted on [Github](https://github.com/canalplus/r7extlib)
 
