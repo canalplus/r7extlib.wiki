@@ -1,40 +1,13 @@
 **External application** that live in an **iframe** inside the webapp are regular website, composed of the classic trio HTML, CSS & Javascript.
 
-External applications cannot access directly to the api of the STB, for security reasons. However to communicate directly with the webapp, they can use a  **[postMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window.postMessage)** API. These type of API allow for two webapp to communicate **whithout sharing memory**.
-
-Depending on the configuration, external apps can be automatically loaded
+External applications cannot access directly to the api of the STB, for security reasons. Depending on the configuration, external apps can be automatically loaded
 on a channel (*autostart mode* or *full screen*) or loaded when the user presses the "Enter" button (*user start mode* or *floating mode*).
-
-## Protocol
-
-For **message exchange** originated by the external application, we use the [**JSON-RPC 2.0** protocol](http://www.jsonrpc.org/specification).
-
-Example of RPC exchange:
-
-```text
-    ==> { id: 42, method: "foo", params: "bar" }
-    <== { id: 42, result: "haha" }
-     or
-    <== { id: 42, error: { code: -32600, message: "invalid request" } }
-```
-
-[[/img/rpc.png]]
-
-When the webapp needs to **broadcast** a message the external application, without response required, we use simple JSON objects with one key. The list of events is documented [[here|EventsList]].
-
-```text
-   <== { "foo": { "bar": "baz" } }
-    (for instance)
-   <== { "key": "Enter" }
-```
-
-[[/img/key_pressed.png]]
 
 ## Example
 
 ### [[R7Ext lib|Library]] dependency
 
-In order to easily communicate with the R7 box, we developped a library that
+In order to easily communicate with the R7 box, we developed a library that
 makes interaction simple. The library is hosted on [Github](https://github.com/canalplus/r7extlib)
 
 To stay in sync, we advise you to use a tool like [bower](http://bower.io/). Here is the way to add the r7extlib to your project:
