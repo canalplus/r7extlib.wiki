@@ -8,4 +8,4 @@ You can build external app for R7 platform. It basically is an **[Embedded appli
 
 - [Player](https://github.com/canalplus/r7extlib/wiki/Player)
 - [Events|EventsList](https://github.com/canalplus/r7extlib/wiki/EventList)
-- [Methods|EventsList](https://github.com/canalplus/r7extlib/wiki/Methods)
+- [Methods](https://github.com/canalplus/r7extlib/wiki/Methods)
