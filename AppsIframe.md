@@ -167,6 +167,46 @@ R7.ready(function() {
 `R7.ready(function() { ... });` is in a way quite similar to
 `$(document).ready(function() { ... });` in jQuery.
 
+
+`R7.grabKey(Key, callback(){...})`can take as many key as the remote controller has:
+```
+"Rewind",
+"Play",
+"Forward",
+"Stop",
+"Pause",
+"Rec",
+"Zoom",
+"Mute",
+"Menu",
+"Guide",
+"TV",
+"Shutdown",
+"Enter",
+"Exit",
+"NextProg",
+"PrevProg",
+"Vdown",
+"Vup",
+"Left",
+"Up",
+"Right",
+"Down",
+"Numeric0",
+"Numeric1",
+"Numeric2",
+"Numeric3",
+"Numeric4",
+"Numeric5",
+"Numeric6",
+"Numeric7",
+"Numeric8",
+"Numeric9",
+"PrevProg","Back",
+"Shutdown",
+"NextProg"
+```
+
 Upload this code, and then try it on the channel you are working on.
 
 You should have an "Application ready" message and then be able to use the
