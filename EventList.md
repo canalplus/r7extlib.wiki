@@ -42,6 +42,3 @@ Events list
 
 **volume:changeVolume** Sent when the volume changed or was muted/unmuted (available with webapp >1.16.3-X)
 
-### See also
-
-* [[addStreamListener|EventsList#addStreamListener]]
