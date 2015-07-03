@@ -5,9 +5,6 @@ on a channel (*autostart mode* or *full screen*) or loaded when the user presses
 
 ## Example
 
-In order to easily communicate with the R7 box, we developed a library that
-makes interaction simple. The library is hosted on [Github](https://github.com/canalplus/r7extlib)
-
 To stay in sync, we advise you to use a tool like [bower](http://bower.io/). Here is the way to add the r7extlib to your project:
 
 ```sh
