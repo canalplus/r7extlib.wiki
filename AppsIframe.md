@@ -168,43 +168,44 @@ R7.ready(function() {
 `$(document).ready(function() { ... });` in jQuery.
 
 
-`R7.grabKey(Key, callback(){...})`can take as many key as the remote controller has:
+`R7.grabKey(Key, callback(){...})`can take as many key as the remote controller has. Here is a list of the keys and their corresponding keyboard keys on chrome:
 ```
-"Rewind",
-"Play",
-"Forward",
-"Stop",
-"Pause",
-"Rec",
-"Zoom",
-"Mute",
-"Menu",
-"Guide",
-"TV",
-"Shutdown",
-"Enter",
-"Exit",
-"NextProg",
-"PrevProg",
-"Vdown",
-"Vup",
-"Left",
-"Up",
-"Right",
-"Down",
-"Numeric0",
-"Numeric1",
-"Numeric2",
-"Numeric3",
-"Numeric4",
-"Numeric5",
-"Numeric6",
-"Numeric7",
-"Numeric8",
-"Numeric9",
-"PrevProg","Back",
-"Shutdown",
-"NextProg"
+'Back',     // Back
+'Enter',    // Enter
+'Exit',     // Esc       ;
+'NextProg', // Page Up   ; fn + ↑
+'PrevProg', // Page Down ; fn + ↓
+'Vdown',    // End       ; fn + →
+'Vup',      // Home      ; fn + ←
+'Left',     // Left      ; ←
+'Up',       // Up        ; ↓
+'Right',    // Right     ; →
+'Down',     // Down      ; ↓
+'Numeric0', // 0
+'Numeric1', //
+'Numeric2', // .
+'Numeric3', // .
+'Numeric4', // .
+'Numeric5', // .
+'Numeric6', // .
+'Numeric7', //
+'Numeric8', //
+'Numeric9', // 9
+'Rewind',   // F1
+'Play',     // F2
+'Forward',  // F3
+'Stop',     // F4
+'Pause',    // F5
+'Rec',      // F6
+'Zoom',     // F7
+'Mute',     // F8
+'Menu',     // F9
+'Guide',    // F10
+'TV',       // F11
+'Shutdown', // F12
+'Shutdown', // Front panel
+'NextProg', // Front panel
+'PrevProg'  // Front panel
 ```
 
 Upload this code, and then try it on the channel you are working on.
